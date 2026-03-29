@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# ⚙️ Build / compiled output
+dist/
+build/
+out/
+
+# Coverage reports
+coverage/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#  IDE / Editor
+.vscode/
+.idea/
+
+# Lock files (optional)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Bundled / minified files
+*.min.js
+*.bundle.js
+
+# Database / ORM (Prisma, Sequelize migrations etc.)
+prisma/migrations/
+migrations/
+
+# Security files
+*.pem
+*.key
+
+# Public uploads (if dynamic)
+uploads/
